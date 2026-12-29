@@ -40,7 +40,7 @@ Co-author, manuscript in preparation. I work on feature engineering, evaluation 
 
 ## Experience
 
-**AI & Application Development Lead Intern**, Onyatrips (Aug – Nov 2026)
+**Lead App Developer Intern & AI Intern**, Onyatrips (Aug – Nov 2026)
 
 - Led a 10-member team: assigned tasks, reviewed progress and coordinated frontend and backend work.
 - Built backend API endpoints and app screens for the company's Flutter app, starting as an App Developer Intern.
@@ -68,7 +68,7 @@ Co-author, manuscript in preparation. I work on feature engineering, evaluation 
 
 ## Certifications and training
 
-- Siemens Data Science Master Program, AICTE EduSkills (May 2026)
+- Siemens Data Science Master Virtual Internship, AICTE EduSkills (Apr – Jun 2026)
 - SmartBridge AI/ML Virtual Internship (May – Jul 2026)
 - Google AI-ML Virtual Internship, AICTE EduSkills: guided TensorFlow projects in image classification and object detection
 - IIT Bombay AI/ML workshop (Dec 2025)
