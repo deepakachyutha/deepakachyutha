@@ -4,7 +4,7 @@ Final-year B.Tech student in Computer Science Engineering (Artificial Intelligen
 
 I build AI systems that show their evidence: answers cite a source, calculations run in code, and I measure what fails as well as what works.
 
-[LinkedIn](https://linkedin.com/in/deepakbattula) · [Portfolio](https://new-portfolio-virid-iota.vercel.app/) · [Email](mailto:deepakbattula@outlook.com)
+[LinkedIn](https://linkedin.com/in/deepakbattula) · [Email](mailto:deepakbattula@outlook.com)
 
 ## Projects
 
